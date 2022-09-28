@@ -1,1 +1,1 @@
-[Usage of QRPhishing](https://github.com/chitranjan01/QRPhishing/wiki/Usage-of-QRPhishing)
+### Thank You!
