@@ -1,5 +1,5 @@
 # Welcome to the QRPhishing wiki!
-The [Google Message Android Application](https://play.google.com/store/apps/details?id=com.google.android.apps.messaging) is installed on most Android Smartphones.This application comprises a feature that enables us to access your messages on the [web](https://messages.google.com/web) by scanning the QR Code. (https://messages.google.com/web)
+The [Google Message Android Application](https://play.google.com/store/apps/details?id=com.google.android.apps.messaging) is installed on most Android Smartphones.This application comprises a feature that enables us to access our messages on the [web](https://messages.google.com/web) by scanning the QR Code. (https://messages.google.com/web)
 
 But the hacker is exploiting this feature to get the OTP (One Time Password) from the user.
 
