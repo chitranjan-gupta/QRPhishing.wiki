@@ -7,6 +7,8 @@ The hacker opens the Google Message [web](https://messages.google.com/web) versi
 
 ### Now the question arises of how the hacker will scan his QR code from the victim's smartphone. 
 ### Here comes the answer.
-Either the hacker somehow manages to get hold of the victim's smartphone and scan the QR code or makes the victim scan the QR code by offering free things like 'Scan this QR code to get an Amazon Voucher'. 
+Either the hacker somehow manages to get hold of the victim's smartphone and scan the QR code or makes the victim scan the QR code by offering free things like 'Scan this QR code to get an Amazon Voucher'.
 
-And the Hacker will send the Password Reset OTP of Many Services (Ex. Facebook, Whatsapp, etc.) on the victim number and hacker receives on Google Message Web and the hacker enters the OTP and reset the password.
+### Consequences of the attack
+
+Now the hacker will send the Password Reset OTP of many services (Ex. Facebook, Whatsapp, etc.) on the victim number and the hacker receives it on his system. If the hacker has the ATM Card of the victim he can withdraw the money.
