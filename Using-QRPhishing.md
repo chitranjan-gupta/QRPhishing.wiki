@@ -8,7 +8,7 @@
 2. Install the Chrome Browser on your system.
 3. Extract the Chrome Web Driver and add in PATH in Linux or System Variable in Windows.
 4. Git clone the QRPhishing on your system.
-   `git clone https://github.com/chitranjan01/QRPhishing`
+   `git clone https://github.com/chitranjan-gupta/QRPhishing`
 5. Change the directory to QRPhishing.
    `cd QRPhishing`
 6. Install all the dependencies
